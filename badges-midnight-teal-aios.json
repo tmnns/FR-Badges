@@ -1,611 +1,372 @@
 {
-  "filters": [
+  "badges": [
     {
-      "id": "stream-netflix",
-      "groupId": "streaming",
-      "name": "Netflix",
-      "pattern": "(?is)(?:(?\u003C![a-z0-9])netflix(?![a-z0-9])|(?\u003C![a-z0-9])(?:nf)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?\u003C![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:nf)(?![a-z0-9]))",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/netflix.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Netflix",
+      "match": "(?is)(?:(?<![a-z0-9])netflix(?![a-z0-9])|(?<![a-z0-9])(?:nf)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?<![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:nf)(?![a-z0-9]))",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/netflix.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-prime-video",
-      "groupId": "streaming",
-      "name": "Prime Video",
-      "pattern": "(?i)\\b(amazon|amzn|prime[\\s._-]*video)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/prime.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Prime Video",
+      "match": "(?i)\\b(amazon|amzn|prime[\\s._-]*video)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/prime.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-apple-tv",
-      "groupId": "streaming",
-      "name": "Apple TV+",
-      "pattern": "(?i)\\b(apple[\\s._-]*tv\\+?|atvp)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/appletv.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Apple TV+",
+      "match": "(?i)\\b(apple[\\s._-]*tv\\+?|atvp)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/appletv.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-disney-plus",
-      "groupId": "streaming",
-      "name": "Disney+",
-      "pattern": "(?is)^(?!.*(?:hotstar)).*?\\b(disney\\+?|dsnp)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/disney.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Disney+",
+      "match": "(?is)^(?!.*(?:hotstar)).*?\\b(disney\\+?|dsnp)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/disney.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-hulu",
-      "groupId": "streaming",
-      "name": "Hulu",
-      "pattern": "(?i)\\bhulu\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/hulu.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Hulu",
+      "match": "(?i)\\bhulu\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/hulu.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-max",
-      "groupId": "streaming",
-      "name": "Max / HBO Max",
-      "pattern": "(?is)(?:(?\u003C![a-z0-9])(?:hbo[\\s._-]*max|hmax)(?![a-z0-9])|(?\u003C![a-z0-9])(?:max)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?\u003C![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:max)(?![a-z0-9]))",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/max.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Max / HBO Max",
+      "match": "(?is)(?:(?<![a-z0-9])(?:hbo[\\s._-]*max|hmax)(?![a-z0-9])|(?<![a-z0-9])(?:max)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?<![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:max)(?![a-z0-9]))",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/max.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-paramount",
-      "groupId": "streaming",
-      "name": "Paramount+",
-      "pattern": "(?i)\\b(paramount\\+?|pmtp)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/paramount.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Paramount+",
+      "match": "(?i)\\b(paramount\\+?|pmtp)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/paramount.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-peacock",
-      "groupId": "streaming",
-      "name": "Peacock",
-      "pattern": "(?is)(?:(?\u003C![a-z0-9])peacock(?![a-z0-9])|(?\u003C![a-z0-9])(?:pck|pcok)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?\u003C![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:pck|pcok)(?![a-z0-9]))",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/peacock.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Peacock",
+      "match": "(?is)(?:(?<![a-z0-9])peacock(?![a-z0-9])|(?<![a-z0-9])(?:pck|pcok)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?<![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:pck|pcok)(?![a-z0-9]))",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/peacock.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-discovery-plus",
-      "groupId": "streaming",
-      "name": "Discovery+",
-      "pattern": "(?i)\\b(discovery\\+|discoveryplus|dscnp)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/discovery.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Discovery+",
+      "match": "(?i)\\b(discovery\\+|discoveryplus|dscnp)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/discovery.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-starz",
-      "groupId": "streaming",
-      "name": "Starz",
-      "pattern": "(?i)\\bstarz\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/starz.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Starz",
+      "match": "(?i)\\bstarz\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/starz.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-lionsgate",
-      "groupId": "streaming",
-      "name": "Lionsgate Play",
-      "pattern": "(?i)\\blionsgate\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/lionsgate.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Lionsgate Play",
+      "match": "(?i)\\blionsgate\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/lionsgate.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-youtube",
-      "groupId": "streaming",
-      "name": "YouTube",
-      "pattern": "(?is)(?:(?\u003C![a-z0-9])youtube(?![a-z0-9])|(?\u003C![a-z0-9])(?:yt)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?\u003C![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:yt)(?![a-z0-9]))",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/youtube.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "YouTube",
+      "match": "(?is)(?:(?<![a-z0-9])youtube(?![a-z0-9])|(?<![a-z0-9])(?:yt)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?<![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:yt)(?![a-z0-9]))",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/youtube.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-crunchyroll",
-      "groupId": "streaming",
-      "name": "Crunchyroll",
-      "pattern": "(?is)(?:(?\u003C![a-z0-9])crunchyroll(?![a-z0-9])|(?\u003C![a-z0-9])(?:cr)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?\u003C![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:cr)(?![a-z0-9]))",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/crunchyroll.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Crunchyroll",
+      "match": "(?is)(?:(?<![a-z0-9])crunchyroll(?![a-z0-9])|(?<![a-z0-9])(?:cr)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?<![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:cr)(?![a-z0-9]))",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/crunchyroll.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-hidive",
-      "groupId": "streaming",
-      "name": "HIDIVE",
-      "pattern": "(?i)\\bhidive\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/hidive.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "HIDIVE",
+      "match": "(?i)\\bhidive\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/hidive.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-adultswim",
-      "groupId": "streaming",
-      "name": "Adult Swim",
-      "pattern": "(?is)(?:(?\u003C![a-z0-9])adult[\\s._-]*swim(?![a-z0-9])|(?\u003C![a-z0-9])(?:as)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?\u003C![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:as)(?![a-z0-9]))",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/adultswim.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Adult Swim",
+      "match": "(?is)(?:(?<![a-z0-9])adult[\\s._-]*swim(?![a-z0-9])|(?<![a-z0-9])(?:as)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?<![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:as)(?![a-z0-9]))",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/adultswim.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-tubi",
-      "groupId": "streaming",
-      "name": "Tubi",
-      "pattern": "(?i)\\btubi\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/tubi.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Tubi",
+      "match": "(?i)\\btubi\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/tubi.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-pluto",
-      "groupId": "streaming",
-      "name": "Pluto TV",
-      "pattern": "(?i)\\b(pluto|plutotv)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/pluto.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Pluto TV",
+      "match": "(?i)\\b(pluto|plutotv)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/pluto.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-freevee",
-      "groupId": "streaming",
-      "name": "Freevee",
-      "pattern": "(?i)\\bfreevee\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/freevee.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Freevee",
+      "match": "(?i)\\bfreevee\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/freevee.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-rakuten",
-      "groupId": "streaming",
-      "name": "Rakuten TV",
-      "pattern": "(?i)\\brakuten\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/rakuten.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Rakuten TV",
+      "match": "(?i)\\brakuten\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/rakuten.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-iplayer",
-      "groupId": "streaming",
-      "name": "BBC iPlayer",
-      "pattern": "(?i)\\b(iplayer|bbc[\\s._-]*iplayer)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/iplayer.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "BBC iPlayer",
+      "match": "(?i)\\b(iplayer|bbc[\\s._-]*iplayer)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/iplayer.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-itvx",
-      "groupId": "streaming",
-      "name": "ITVX",
-      "pattern": "(?i)\\bitvx\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/itvx.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "ITVX",
+      "match": "(?i)\\bitvx\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/itvx.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-ch4",
-      "groupId": "streaming",
-      "name": "Channel 4",
-      "pattern": "(?is)(?:(?\u003C![a-z0-9])(?:channel[\\s._-]*4|all4)(?![a-z0-9])|(?\u003C![a-z0-9])(?:ch4)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?\u003C![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:ch4)(?![a-z0-9]))",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/ch4.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Channel 4",
+      "match": "(?is)(?:(?<![a-z0-9])(?:channel[\\s._-]*4|all4)(?![a-z0-9])|(?<![a-z0-9])(?:ch4)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?<![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:ch4)(?![a-z0-9]))",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/ch4.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-skyshowtime",
-      "groupId": "streaming",
-      "name": "SkyShowtime",
-      "pattern": "(?i)(?\u003C![a-z0-9])(?:skyshowtime|sky[\\s._-]*showtime|skst)(?![a-z0-9])",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/skyshowtime.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "SkyShowtime",
+      "match": "(?i)(?<![a-z0-9])(?:skyshowtime|sky[\\s._-]*showtime|skst)(?![a-z0-9])",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/skyshowtime.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-canal",
-      "groupId": "streaming",
-      "name": "Canal+",
-      "pattern": "(?i)\\b(canal\\+?|canalplus)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/canal.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Canal+",
+      "match": "(?i)\\b(canal\\+?|canalplus)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/canal.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-movistar",
-      "groupId": "streaming",
-      "name": "Movistar+",
-      "pattern": "(?i)\\b(movistar\\+?|movistarplus)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/movistar.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Movistar+",
+      "match": "(?i)\\b(movistar\\+?|movistarplus)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/movistar.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-wowtv",
-      "groupId": "streaming",
-      "name": "WOW TV",
-      "pattern": "(?i)\\bwowtv\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/wowtv.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "WOW TV",
+      "match": "(?i)\\bwowtv\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/wowtv.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-crave",
-      "groupId": "streaming",
-      "name": "Crave",
-      "pattern": "(?is)(?:(?!)|(?\u003C![a-z0-9])(?:crave)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?\u003C![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:crave)(?![a-z0-9]))",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/crave.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Crave",
+      "match": "(?is)(?:(?!)|(?<![a-z0-9])(?:crave)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?<![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:crave)(?![a-z0-9]))",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/crave.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-stan",
-      "groupId": "streaming",
-      "name": "Stan",
-      "pattern": "(?is)(?:(?!)|(?\u003C![a-z0-9])(?:stan)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?\u003C![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:stan)(?![a-z0-9]))",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/stan.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Stan",
+      "match": "(?is)(?:(?!)|(?<![a-z0-9])(?:stan)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?<![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:stan)(?![a-z0-9]))",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/stan.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-binge",
-      "groupId": "streaming",
-      "name": "Binge",
-      "pattern": "(?is)(?:(?!)|(?\u003C![a-z0-9])(?:binge)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?\u003C![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:binge)(?![a-z0-9]))",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/binge.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Binge",
+      "match": "(?is)(?:(?!)|(?<![a-z0-9])(?:binge)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?<![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:binge)(?![a-z0-9]))",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/binge.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-foxtel",
-      "groupId": "streaming",
-      "name": "Foxtel",
-      "pattern": "(?i)\\bfoxtel\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/foxtel.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Foxtel",
+      "match": "(?i)\\bfoxtel\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/foxtel.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-jiohotstar",
-      "groupId": "streaming",
-      "name": "JioHotstar",
-      "pattern": "(?i)\\b(jiohotstar|hotstar|jio[\\s._-]*hotstar)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/jiohotstar.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "JioHotstar",
+      "match": "(?i)\\b(jiohotstar|hotstar|jio[\\s._-]*hotstar)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/jiohotstar.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-jiocinema",
-      "groupId": "streaming",
-      "name": "JioCinema",
-      "pattern": "(?i)\\b(jiocinema|jio[\\s._-]*cinema)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/jiocinema.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "JioCinema",
+      "match": "(?i)\\b(jiocinema|jio[\\s._-]*cinema)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/jiocinema.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-zee5",
-      "groupId": "streaming",
-      "name": "ZEE5",
-      "pattern": "(?i)\\bzee5\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/zee5.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "ZEE5",
+      "match": "(?i)\\bzee5\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/zee5.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-sonyliv",
-      "groupId": "streaming",
-      "name": "Sony LIV",
-      "pattern": "(?i)\\b(sonyliv|sony[\\s._-]*liv)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/sonyliv.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Sony LIV",
+      "match": "(?i)\\b(sonyliv|sony[\\s._-]*liv)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/sonyliv.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-sunnxt",
-      "groupId": "streaming",
-      "name": "Sun NXT",
-      "pattern": "(?i)\\b(sunnxt|sun[\\s._-]*nxt)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/sunnxt.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Sun NXT",
+      "match": "(?i)\\b(sunnxt|sun[\\s._-]*nxt)\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/sunnxt.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-aha",
-      "groupId": "streaming",
-      "name": "Aha",
-      "pattern": "(?is)(?:(?!)|(?\u003C![a-z0-9])(?:aha)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?\u003C![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:aha)(?![a-z0-9]))",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/aha.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Aha",
+      "match": "(?is)(?:(?!)|(?<![a-z0-9])(?:aha)(?![a-z0-9])(?=[\\s._-]?web(?:[\\s._-]?(?:dl|rip))?(?![a-z0-9]))|(?<![a-z0-9])web(?:[\\s._-]?(?:dl|rip))?[\\s._-]?(?:aha)(?![a-z0-9]))",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/aha.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-voot",
-      "groupId": "streaming",
-      "name": "Voot",
-      "pattern": "(?i)\\bvoot\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/voot.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Voot",
+      "match": "(?i)\\bvoot\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/voot.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-hoichoi",
-      "groupId": "streaming",
-      "name": "Hoichoi",
-      "pattern": "(?i)\\bhoichoi\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/hoichoi.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Hoichoi",
+      "match": "(?i)\\bhoichoi\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/hoichoi.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-viu",
-      "groupId": "streaming",
-      "name": "Viu",
-      "pattern": "(?i)\\bviu\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/viu.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Viu",
+      "match": "(?i)\\bviu\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/viu.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-iqiyi",
-      "groupId": "streaming",
-      "name": "iQIYI",
-      "pattern": "(?i)\\biqiyi\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/iqiyi.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "iQIYI",
+      "match": "(?i)\\biqiyi\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/iqiyi.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-wetv",
-      "groupId": "streaming",
-      "name": "WeTV",
-      "pattern": "(?i)\\bwetv\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/wetv.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "WeTV",
+      "match": "(?i)\\bwetv\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/wetv.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-shahid",
-      "groupId": "streaming",
-      "name": "Shahid",
-      "pattern": "(?i)\\bshahid\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/shahid.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Shahid",
+      "match": "(?i)\\bshahid\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/shahid.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-criterion-ch",
-      "groupId": "streaming",
-      "name": "Criterion Channel",
-      "pattern": "(?i)\\bcriterion[\\s._-]*channel\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/criterion-ch.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Criterion Channel",
+      "match": "(?i)\\bcriterion[\\s._-]*channel\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/criterion-ch.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-mubi",
-      "groupId": "streaming",
-      "name": "MUBI",
-      "pattern": "(?i)\\bmubi\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/mubi.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "MUBI",
+      "match": "(?i)\\bmubi\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/mubi.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-curiositystream",
-      "groupId": "streaming",
-      "name": "Curiosity Stream",
-      "pattern": "(?i)\\bcuriosity[\\s._-]*stream\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/curiosity.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
+      "label": "Curiosity Stream",
+      "match": "(?i)\\bcuriosity[\\s._-]*stream\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/curiosity.webp",
+      "fields": [
+        "description"
+      ]
     },
     {
-      "id": "stream-shudder",
-      "groupId": "streaming",
-      "name": "Shudder",
-      "pattern": "(?i)\\bshudder\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/shudder.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
-    }
-  ],
-  "groups": [
-    {
-      "id": "streaming",
-      "name": "Streaming Platforms",
-      "color": "#00897B",
-      "borderColor": "#004D40",
-      "isExpanded": true
+      "label": "Shudder",
+      "match": "(?i)\\bshudder\\b",
+      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Midnight-Teal/shudder.webp",
+      "fields": [
+        "description"
+      ]
     }
   ]
 }
