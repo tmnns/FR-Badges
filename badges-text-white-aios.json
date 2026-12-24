@@ -89,6 +89,14 @@
       ]
     },
     {
+      "label": "Dolby TrueHD",
+      "match": "TrueHD",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/truehd.png",
+      "fields": [
+        "audioTags"
+      ]
+    },
+    {
       "label": "DTS-HD MA",
       "match": "DTS-HD MA",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtshd-ma.png",
