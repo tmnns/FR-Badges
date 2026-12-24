@@ -2,7 +2,7 @@
   "badges": [
     {
       "label": "Dolby Vision",
-      "match": "^DV$",
+      "match": "DV",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dolby-vision.png",
       "fields": [
         "visualTags"
@@ -10,7 +10,7 @@
     },
     {
       "label": "HDR10+",
-      "match": "^HDR10\\+$",
+      "match": "HDR10\\+",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/hdr10plus.png",
       "fields": [
         "visualTags"
@@ -34,7 +34,7 @@
     },
     {
       "label": "HLG",
-      "match": "^HLG$",
+      "match": "HLG",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/hlg.png",
       "fields": [
         "visualTags"
@@ -42,7 +42,7 @@
     },
     {
       "label": "10-Bit Color",
-      "match": "^10bit$",
+      "match": "10bit",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/10bit.png",
       "fields": [
         "visualTags"
@@ -50,7 +50,7 @@
     },
     {
       "label": "SDR",
-      "match": "^SDR$",
+      "match": "SDR",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/sdr.png",
       "fields": [
         "visualTags"
@@ -58,7 +58,7 @@
     },
     {
       "label": "IMAX",
-      "match": "^IMAX$",
+      "match": "IMAX",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/imax.png",
       "fields": [
         "visualTags"
@@ -66,7 +66,7 @@
     },
     {
       "label": "AI Enhanced",
-      "match": "^(?:AI|Upscaled)$",
+      "match": "AI|Upscaled",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/ai-enhanced.png",
       "fields": [
         "visualTags"
@@ -74,7 +74,7 @@
     },
     {
       "label": "Dolby Atmos",
-      "match": "^Atmos$",
+      "match": "Atmos",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/atmos.png",
       "fields": [
         "audioTags"
@@ -82,7 +82,7 @@
     },
     {
       "label": "DTS:X",
-      "match": "^DTS:X$",
+      "match": "DTS:X",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtsx.png",
       "fields": [
         "audioTags"
@@ -90,7 +90,7 @@
     },
     {
       "label": "DTS-HD MA",
-      "match": "^DTS-HD MA$",
+      "match": "DTS-HD MA",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtshd-ma.png",
       "fields": [
         "audioTags"
@@ -98,7 +98,7 @@
     },
     {
       "label": "FLAC Lossless",
-      "match": "^FLAC$",
+      "match": "FLAC",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/flac.png",
       "fields": [
         "audioTags"
@@ -114,7 +114,7 @@
     },
 	{
       "label": "DTS-ES",
-      "match": "^DTS-ES$",
+      "match": "DTS-ES",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtses.png",
       "fields": [
         "audioTags"
@@ -130,7 +130,7 @@
     },
     {
       "label": "Dolby Digital Plus (DD+)",
-      "match": "^DD\\+$",
+      "match": "DD\\+",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/ddplus.png",
       "fields": [
         "audioTags"
@@ -146,7 +146,7 @@
     },
     {
       "label": "Opus",
-      "match": "^OPUS$",
+      "match": "OPUS",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/opus.png",
       "fields": [
         "audioTags"
@@ -154,7 +154,7 @@
     },
     {
       "label": "AAC",
-      "match": "^AAC$",
+      "match": "AAC",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/aac.png",
       "fields": [
         "audioTags"
@@ -162,7 +162,7 @@
     },
     {
       "label": "PCM / LPCM",
-      "match": "^PCM$",
+      "match": "PCM",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/pcm.png",
       "fields": [
         "audioTags"
@@ -170,7 +170,7 @@
     },
     {
       "label": "7.1 Surround",
-      "match": "^7\\.1$",
+      "match": "7\\.1",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/7-1.png",
       "fields": [
         "audioChannels"
@@ -178,7 +178,7 @@
     },
     {
       "label": "6.1 Surround",
-      "match": "^6\\.1$",
+      "match": "6\\.1",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/6-1.png",
       "fields": [
         "audioChannels"
@@ -186,7 +186,7 @@
     },
     {
       "label": "5.1 Surround",
-      "match": "^5\\.1$",
+      "match": "5\\.1",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/5-1.png",
       "fields": [
         "audioChannels"
@@ -194,7 +194,7 @@
     },
     {
       "label": "2.0 Stereo",
-      "match": "^2\\.0$",
+      "match": "2\\.0",
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/2-0.png",
       "fields": [
         "audioChannels"
