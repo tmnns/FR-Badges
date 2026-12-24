@@ -14,7 +14,8 @@
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/hdr10plus.png",
       "fields": [
         "visualTags"
-      ]
+      ],
+	  "group": "HDR"
     },
     {
       "label": "HDR10",
@@ -22,7 +23,8 @@
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/hdr10.png",
       "fields": [
         "visualTags"
-      ]
+      ],
+	  "group": "HDR"
     },
     {
       "label": "HDR",
@@ -30,7 +32,8 @@
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/hdr.png",
       "fields": [
         "visualTags"
-      ]
+      ],
+	  "group": "HDR"
     },
     {
       "label": "HLG",
@@ -86,7 +89,8 @@
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtsx.png",
       "fields": [
         "audioTags"
-      ]
+      ],
+	  "group": "DTS"
     },
     {
       "label": "Dolby TrueHD",
@@ -102,7 +106,8 @@
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtshd-ma.png",
       "fields": [
         "audioTags"
-      ]
+      ],
+	  "group": "DTS"
     },
     {
       "label": "FLAC Lossless",
@@ -118,7 +123,8 @@
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtshd-hra.png",
       "fields": [
         "audioTags"
-      ]
+      ],
+	  "group": "DTS"
     },
 	{
       "label": "DTS-ES",
@@ -126,7 +132,8 @@
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtses.png",
       "fields": [
         "audioTags"
-      ]
+      ],
+	  "group": "DTS"
     },
 	{
       "label": "DTS",
@@ -134,7 +141,8 @@
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dts.png",
       "fields": [
         "audioTags"
-      ]
+      ],
+	  "group": "DTS"
     },
     {
       "label": "Dolby Digital Plus (DD+)",
@@ -142,7 +150,8 @@
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/ddplus.png",
       "fields": [
         "audioTags"
-      ]
+      ],
+	  "group": "DD"
     },
     {
       "label": "Dolby Digital (AC3)",
@@ -150,7 +159,8 @@
       "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dd.png",
       "fields": [
         "audioTags"
-      ]
+      ],
+	  "group": "DD"
     },
     {
       "label": "Opus",
