@@ -1,83 +1,75 @@
 {
   "badges": [
     {
-      "label": "8K UHD",
-      "match": "(?is)(?:^(?:(?!\\b(?:2160p|1440p|1080p|720p|576p|480p|360p|240p|144p)\\b).)*?\\b(?:4320p)\\b|^(?!.*\\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|360p|240p|144p)\\b)(?:(?!\\b(?:4k|uhd|ultra[\\s._-]*hd|2k|qhd|fhd|full[\\s._-]*hd)\\b).)*?\\b(?:8k)\\b)",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-White-Black/8k.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
       "label": "4K UHD",
-      "match": "(?is)(?:^(?:(?!\\b(?:4320p|1440p|1080p|720p|576p|480p|360p|240p|144p)\\b).)*?\\b(?:2160p)\\b|^(?!.*\\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|360p|240p|144p)\\b)(?:(?!\\b(?:8k|2k|qhd|fhd|full[\\s._-]*hd)\\b).)*?\\b(?:4k|uhd|ultra[\\s._-]*hd)\\b)",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-White-Black/4k.png",
+      "match": "2160p",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-White-Black/4k.png",
       "fields": [
-        "description"
+        "resolution"
       ]
     },
     {
       "label": "1440p QHD",
-      "match": "(?is)(?:^(?:(?!\\b(?:4320p|2160p|1080p|720p|576p|480p|360p|240p|144p)\\b).)*?\\b(?:1440p)\\b|^(?!.*\\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|360p|240p|144p)\\b)(?:(?!\\b(?:8k|4k|uhd|ultra[\\s._-]*hd|fhd|full[\\s._-]*hd)\\b).)*?\\b(?:2k|qhd)\\b)",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-White-Black/1440p.png",
+      "match": "1440p",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-White-Black/1440p.png",
       "fields": [
-        "description"
+        "resolution"
       ]
     },
     {
       "label": "1080p FHD",
-      "match": "(?is)(?:^(?:(?!\\b(?:4320p|2160p|1440p|720p|576p|480p|360p|240p|144p)\\b).)*?\\b(?:1080p)\\b|^(?!.*\\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|360p|240p|144p)\\b)(?:(?!\\b(?:8k|4k|uhd|ultra[\\s._-]*hd|2k|qhd)\\b).)*?\\b(?:fhd|full[\\s._-]*hd)\\b)",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-White-Black/1080p.png",
+      "match": "1080p",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-White-Black/1080p.png",
       "fields": [
-        "description"
+        "resolution"
       ]
     },
     {
       "label": "720p HD",
-      "match": "(?is)(?:^(?:(?!\\b(?:4320p|2160p|1440p|1080p|576p|480p|360p|240p|144p)\\b).)*?\\b(?:720p)\\b)",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-White-Black/720p.png",
+      "match": "720p",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-White-Black/720p.png",
       "fields": [
-        "description"
+        "resolution"
       ]
     },
     {
       "label": "576p PAL",
-      "match": "(?is)(?:^(?:(?!\\b(?:4320p|2160p|1440p|1080p|720p|480p|360p|240p|144p)\\b).)*?\\b(?:576p)\\b)",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-White-Black/576p.png",
+      "match": "576p",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-White-Black/576p.png",
       "fields": [
-        "description"
+        "resolution"
       ]
     },
     {
       "label": "480p SD",
-      "match": "(?is)(?:^(?:(?!\\b(?:4320p|2160p|1440p|1080p|720p|576p|360p|240p|144p)\\b).)*?\\b(?:480p)\\b)",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-White-Black/480p.png",
+      "match": "480p",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-White-Black/480p.png",
       "fields": [
-        "description"
+        "resolution"
       ]
     },
     {
       "label": "360p / Low-Res",
-      "match": "(?is)(?:^(?:(?!\\b(?:4320p|2160p|1440p|1080p|720p|576p|480p)\\b).)*?\\b(?:360p)\\b)",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-White-Black/360p.png",
+      "match": "360p",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-White-Black/360p.png",
       "fields": [
-        "description"
+        "resolution"
       ]
     },
     {
       "label": "240p",
-      "match": "(?is)^(?:(?!\\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|360p)\\b).)*?\\b240p\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-White-Black/240p.png",
+      "match": "240p",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-White-Black/240p.png",
       "fields": [
-        "description"
+        "resolution"
       ]
     },
     {
       "label": "144p",
-      "match": "(?is)^(?:(?!\\b(?:4320p|2160p|1440p|1080p|720p|576p|480p|360p|240p)\\b).)*?\\b144p\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-White-Black/144p.png",
+      "match": "144p",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-White-Black/144p.png",
       "fields": [
-        "description"
+        "resolution"
       ]
     }
   ]

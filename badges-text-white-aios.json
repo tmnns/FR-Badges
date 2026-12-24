@@ -2,402 +2,202 @@
   "badges": [
     {
       "label": "Dolby Vision",
-      "match": "(?is)^(?!(?:[^\\n]*\\n|(?:\\[[^\\]\\n]{1,12}\\][ ]*)?torrentio[ ]+)?[ ]*(?:4k|2160p|1080p)[ ]+dv(?:[ ]*\\|[ ]*hdr)?\\s*$)(?!(?:.*?\\b(dv[\\s._-]?p7|dovi[\\s._-]?p7|profile[\\s._-]?7)\\b|.*?\\b(dv[\\s._-]?p8|dovi[\\s._-]?p8|profile[\\s._-]?8)\\b)).*?\\b(dolby[\\s._-]*vision|dovi|dv)\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dolby-vision.png",
+      "match": "^DV$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dolby-vision.png",
       "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "Dolby Vision P7",
-      "match": "(?i)\\b(dv[\\s._-]?p7|dovi[\\s._-]?p7|profile[\\s._-]?7)\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dv-p7.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "Dolby Vision P8",
-      "match": "(?i)\\b(dv[\\s._-]?p8|dovi[\\s._-]?p8|profile[\\s._-]?8)\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dv-p8.png",
-      "fields": [
-        "description"
+        "visualTags"
       ]
     },
     {
       "label": "HDR10+",
-      "match": "(?is)^(?!.*\\b(?:dolby[\\s._-]*vision|dovi|dv)\\b)(?!(?:.*?\\b(dv[\\s._-]?p7|dovi[\\s._-]?p7|profile[\\s._-]?7)\\b|.*?\\b(dv[\\s._-]?p8|dovi[\\s._-]?p8|profile[\\s._-]?8)\\b)).*?(?<![a-z0-9])(?:hdr10\\+|hdr10[\\s._-]*plus|hdr[\\s._-]*10[\\s._-]*\\+)",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/hdr10plus.png",
+      "match": "^HDR10\\+$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/hdr10plus.png",
       "fields": [
-        "description"
+        "visualTags"
       ]
     },
     {
       "label": "HDR10",
-      "match": "(?is)^(?!.*\\b(?:dolby[\\s._-]*vision|dovi|dv)\\b)(?!(?:.*?\\b(dv[\\s._-]?p7|dovi[\\s._-]?p7|profile[\\s._-]?7)\\b|.*?\\b(dv[\\s._-]?p8|dovi[\\s._-]?p8|profile[\\s._-]?8)\\b)|.*?(?<![a-z0-9])(?:hdr10\\+|hdr10[\\s._-]*plus|hdr[\\s._-]*10[\\s._-]*\\+)).*?\\b(hdr10|hdr[\\s._-]*10)\\b(?!\\s*(?:\\+|plus))",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/hdr10.png",
+      "match": "^HDR10$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/hdr10.png",
       "fields": [
-        "description"
+        "visualTags"
       ]
     },
     {
       "label": "HDR",
-      "match": "(?is)^(?!.*\\b(?:dolby[\\s._-]*vision|dovi|dv)\\b)(?!(?:[^\\n]*\\n|(?:\\[[^\\]\\n]{1,12}\\][ ]*)?torrentio[ ]+)?[ ]*(?:4k|2160p|1080p)[ ]+(?:dv[ ]*\\|[ ]*)?hdr\\s*$|(?:.*?\\b(dv[\\s._-]?p7|dovi[\\s._-]?p7|profile[\\s._-]?7)\\b|.*?\\b(dv[\\s._-]?p8|dovi[\\s._-]?p8|profile[\\s._-]?8)\\b)|.*?(?<![a-z0-9])(?:hdr10\\+|hdr10[\\s._-]*plus|hdr[\\s._-]*10[\\s._-]*\\+)|.*?\\bhlg\\b|.*?\\bhdr[\\s._-]*10).*?\\bhdr\\b(?!\\s*(?:10|\\+))",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/hdr.png",
+      "match": "^HDR$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/hdr.png",
       "fields": [
-        "description"
+        "visualTags"
       ]
     },
     {
       "label": "HLG",
-      "match": "(?is)^(?!.*\\b(?:dolby[\\s._-]*vision|dovi|dv)\\b).*?\\bhlg\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/hlg.png",
+      "match": "^HLG$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/hlg.png",
       "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "SDR",
-      "match": "(?i)\\bsdr\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/sdr.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "12-Bit Color",
-      "match": "(?is)^(?:(?!(?:\\b(10[\\s._-]?bit|hi10p)\\b|\\b8[\\s._-]?bit\\b)).)*?\\b12[\\s._-]?bit\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/12bit.png",
-      "fields": [
-        "description"
+        "visualTags"
       ]
     },
     {
       "label": "10-Bit Color",
-      "match": "(?is)^(?:(?!(?:\\b12[\\s._-]?bit\\b|\\b8[\\s._-]?bit\\b)).)*?\\b(10[\\s._-]?bit|hi10p)\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/10bit.png",
+      "match": "^10bit$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/10bit.png",
       "fields": [
-        "description"
+        "visualTags"
       ]
     },
     {
-      "label": "8-Bit Color",
-      "match": "(?is)^(?:(?!(?:\\b12[\\s._-]?bit\\b|\\b(10[\\s._-]?bit|hi10p)\\b)).)*?\\b8[\\s._-]?bit\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/8bit.png",
+      "label": "SDR",
+      "match": "^SDR$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/sdr.png",
       "fields": [
-        "description"
+        "visualTags"
+      ]
+    },
+    {
+      "label": "IMAX",
+      "match": "^IMAX$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/imax.png",
+      "fields": [
+        "visualTags"
       ]
     },
     {
       "label": "AI Enhanced",
-      "match": "(?i)(?<![a-z0-9])(?:ai[\\s._-]?(?:upscal(?:e|ed|ing)|enhanc(?:e|ed|ement)|remaster(?:ed)?|restor(?:ed|ation)|generated|colou?r(?:ed|ized)?|sr)|upscaled?|topaz|waifu2x|esrgan)(?![a-z0-9])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/ai-enhanced.png",
+      "match": "^(?:AI|Upscaled)$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/ai-enhanced.png",
       "fields": [
-        "description"
+        "visualTags"
       ]
     },
     {
       "label": "Dolby Atmos",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])(?:truehd|true[\\s._-]*hd)(?![a-z])|(?<![a-z0-9])(?:ddp|dd\\+|dolby[\\s._-]*digital[\\s._-]*plus|e-?ac-?3)(?![a-z+])|(?<![a-z0-9])ddpa\\d?(?![a-z])|(?<![a-z0-9])(?:dv|dovi|dolby[\\s._-]*vision)(?![a-z0-9]))).*?(?<![a-z0-9])atmos(?![a-z])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/atmos.png",
+      "match": "^Atmos$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/atmos.png",
       "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "Atmos TrueHD",
-      "match": "(?is)^(?=.*(?<![a-z0-9])atmos(?![a-z]))(?=.*(?<![a-z0-9])(?:truehd|true[\\s._-]*hd)(?![a-z])).*",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/atmos-truehd.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "Atmos Digital+",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])(?:truehd|true[\\s._-]*hd)(?![a-z])))(?=.*(?:(?<![a-z0-9])atmos(?![a-z])|(?<![a-z0-9])ddpa\\d?(?![a-z])))(?=.*(?:(?<![a-z0-9])(?:ddp|dd\\+|dolby[\\s._-]*digital[\\s._-]*plus|e-?ac-?3)(?![a-z+])|(?<![a-z0-9])ddpa\\d?(?![a-z]))).*",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/atmos-ddplus.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "Atmos + DV",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])(?:truehd|true[\\s._-]*hd)(?![a-z])|(?<![a-z0-9])(?:ddp|dd\\+|dolby[\\s._-]*digital[\\s._-]*plus|e-?ac-?3)(?![a-z+])|(?<![a-z0-9])ddpa\\d?(?![a-z])))(?=.*(?<![a-z0-9])(?:dv|dovi|dolby[\\s._-]*vision)(?![a-z0-9])).*?(?<![a-z0-9])atmos(?![a-z])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/atmos-dv.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "Dolby TrueHD",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])atmos(?![a-z])|(?<![a-z0-9])ddpa\\d?(?![a-z])|(?<![a-z0-9])(?:dv|dovi|dolby[\\s._-]*vision)(?![a-z0-9]))).*?(?<![a-z0-9])(?:truehd|true[\\s._-]*hd)(?![a-z])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/truehd.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "TrueHD + DV",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])atmos(?![a-z])|(?<![a-z0-9])ddpa\\d?(?![a-z])))(?=.*(?<![a-z0-9])(?:dv|dovi|dolby[\\s._-]*vision)(?![a-z0-9])).*?(?<![a-z0-9])(?:truehd|true[\\s._-]*hd)(?![a-z])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/truehd-dv.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "Dolby Digital Plus (DD+)",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])atmos(?![a-z])|(?<![a-z0-9])ddpa\\d?(?![a-z])|(?<![a-z0-9])(?:truehd|true[\\s._-]*hd)(?![a-z])|(?<![a-z0-9])(?:dv|dovi|dolby[\\s._-]*vision)(?![a-z0-9]))).*?(?<![a-z0-9])(?:ddp|dd\\+|dolby[\\s._-]*digital[\\s._-]*plus|e-?ac-?3)(?![a-z+])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/ddplus.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "DD+ + DV",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])atmos(?![a-z])|(?<![a-z0-9])ddpa\\d?(?![a-z])|(?<![a-z0-9])(?:truehd|true[\\s._-]*hd)(?![a-z])))(?=.*(?<![a-z0-9])(?:dv|dovi|dolby[\\s._-]*vision)(?![a-z0-9])).*?(?<![a-z0-9])(?:ddp|dd\\+|dolby[\\s._-]*digital[\\s._-]*plus|e-?ac-?3)(?![a-z+])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/ddplus-dv.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "Dolby Digital (AC3)",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])(?:ddp|dd\\+|dolby[\\s._-]*digital[\\s._-]*plus|e-?ac-?3)(?![a-z+])|(?<![a-z0-9])(?:dv|dovi|dolby[\\s._-]*vision)(?![a-z0-9]))).*?(?<![a-z0-9])(?:dd|dolby[\\s._-]*digital|ac-?3)(?![a-z+])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dd.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "DD + DV",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])(?:ddp|dd\\+|dolby[\\s._-]*digital[\\s._-]*plus|e-?ac-?3)(?![a-z+])))(?=.*(?<![a-z0-9])(?:dv|dovi|dolby[\\s._-]*vision)(?![a-z0-9])).*?(?<![a-z0-9])(?:dd|dolby[\\s._-]*digital|ac-?3)(?![a-z+])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dd-dv.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "Dolby AC-4",
-      "match": "(?i)\\bac-?4\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/ac4.png",
-      "fields": [
-        "description"
+        "audioTags"
       ]
     },
     {
       "label": "DTS:X",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])dts[\\s._-]*hd(?![a-z])|(?:(?<![a-z0-9])dts[\\s._-]*hd[\\s._-]*(?:ma|master)|(?<![a-z0-9])dts[\\s._-]*ma(?![a-z])|dtshdma))).*?(?<![a-z0-9])dts[\\s._:-]*x(?![a-z0-9])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dtsx.png",
+      "match": "^DTS:X$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtsx.png",
       "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "DTS:X HD MA",
-      "match": "(?is)^(?=.*(?<![a-z0-9])dts[\\s._:-]*x(?![a-z0-9]))(?=.*(?:(?<![a-z0-9])dts[\\s._-]*hd[\\s._-]*(?:ma|master)|(?<![a-z0-9])dts[\\s._-]*ma(?![a-z])|dtshdma)).*",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dtsx-hdma.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "DTS:X HD",
-      "match": "(?is)^(?!.*(?:(?:(?<![a-z0-9])dts[\\s._-]*hd[\\s._-]*(?:ma|master)|(?<![a-z0-9])dts[\\s._-]*ma(?![a-z])|dtshdma)))(?=.*(?<![a-z0-9])dts[\\s._:-]*x(?![a-z0-9]))(?=.*(?<![a-z0-9])dts[\\s._-]*hd(?![a-z])).*",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dtsx-hd.png",
-      "fields": [
-        "description"
+        "audioTags"
       ]
     },
     {
       "label": "DTS-HD MA",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])dts[\\s._:-]*x(?![a-z0-9]))).*?(?<![a-z0-9])(?:dts[\\s._-]*hd[\\s._-]*ma|dts[\\s._-]*hd[\\s._-]*master)(?![a-z0-9])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dtshd-ma.png",
+      "match": "^DTS-HD MA$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtshd-ma.png",
       "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "DTS-HD HRA",
-      "match": "(?is)^(?!.*(?:(?<![a-z0-9])dts[\\s._:-]*x(?![a-z0-9]))).*?(?<![a-z0-9])dts[\\s._-]*hd[\\s._-]*hra(?![a-z0-9])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dtshd-hra.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "DTS-ES",
-      "match": "(?i)\\b(dts[\\s._-]*es)\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dtses.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "DTS",
-      "match": "(?i)\\bdts\\b(?![ \\s._:-]*(hd|x|ma|es|hra))",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/dts.png",
-      "fields": [
-        "description"
+        "audioTags"
       ]
     },
     {
       "label": "FLAC Lossless",
-      "match": "(?i)\\bflac\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/flac.png",
+      "match": "^FLAC$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/flac.png",
       "fields": [
-        "description"
+        "audioTags"
+      ]
+    },
+	{
+      "label": "DTS-HD HRA",
+      "match": "^DTS-HD$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtshd-hra.png",
+      "fields": [
+        "audioTags"
+      ]
+    },
+	{
+      "label": "DTS-ES",
+      "match": "^DTS-ES$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dtses.png",
+      "fields": [
+        "audioTags"
+      ]
+    },
+	{
+      "label": "DTS",
+      "match": "^DTS$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dts.png",
+      "fields": [
+        "audioTags"
       ]
     },
     {
-      "label": "ALAC Lossless",
-      "match": "(?i)\\balac\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/alac.png",
+      "label": "Dolby Digital Plus (DD+)",
+      "match": "^DD\\+$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/ddplus.png",
       "fields": [
-        "description"
+        "audioTags"
       ]
     },
     {
-      "label": "PCM / LPCM",
-      "match": "(?i)\\b(lpcm|pcm)\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/pcm.png",
+      "label": "Dolby Digital (AC3)",
+      "match": "^DD$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/dd.png",
       "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "AAC",
-      "match": "(?i)\\baac\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/aac.png",
-      "fields": [
-        "description"
+        "audioTags"
       ]
     },
     {
       "label": "Opus",
-      "match": "(?i)\\bopus\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/opus.png",
+      "match": "^OPUS$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/opus.png",
       "fields": [
-        "description"
+        "audioTags"
       ]
     },
     {
-      "label": "Ogg Vorbis",
-      "match": "(?i)\\b(vorbis|ogg)\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/vorbis.png",
+      "label": "AAC",
+      "match": "^AAC$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/aac.png",
       "fields": [
-        "description"
+        "audioTags"
       ]
     },
     {
-      "label": "MP3",
-      "match": "(?i)\\bmp3\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/mp3.png",
+      "label": "PCM / LPCM",
+      "match": "^PCM$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/pcm.png",
       "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "WMA Audio",
-      "match": "(?i)\\bwma\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/wma.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "9.1.6 Audio",
-      "match": "(?i)\\b9[\\s._-]1[\\s._-]6\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/9-1-6.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "9.1.4 Audio",
-      "match": "(?i)\\b9[\\s._-]1[\\s._-]4\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/9-1-4.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "7.1.4 Audio",
-      "match": "(?i)\\b7[\\s._-]1[\\s._-]4\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/7-1-4.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "7.1.2 Audio",
-      "match": "(?i)\\b7[\\s._-]1[\\s._-]2\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/7-1-2.png",
-      "fields": [
-        "description"
+        "audioTags"
       ]
     },
     {
       "label": "7.1 Surround",
-      "match": "(?i)\\b(7[\\s._-]1|8ch)\\b(?![ \\s._-]*[24])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/7-1.png",
+      "match": "^7\\.1$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/7-1.png",
       "fields": [
-        "description"
+        "audioChannels"
       ]
     },
     {
       "label": "6.1 Surround",
-      "match": "(?i)\\b(6[\\s._-]1|7ch)\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/6-1.png",
+      "match": "^6\\.1$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/6-1.png",
       "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "5.1.4 Audio",
-      "match": "(?i)\\b5[\\s._-]1[\\s._-]4\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/5-1-4.png",
-      "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "5.1.2 Audio",
-      "match": "(?i)\\b5[\\s._-]1[\\s._-]2\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/5-1-2.png",
-      "fields": [
-        "description"
+        "audioChannels"
       ]
     },
     {
       "label": "5.1 Surround",
-      "match": "(?i)\\b(5[\\s._-]1|6ch)\\b(?![ \\s._-]*[24])",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/5-1.png",
+      "match": "^5\\.1$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/5-1.png",
       "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "2.1 Audio",
-      "match": "(?i)\\b(2[\\s._-]1|3ch)\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/2-1.png",
-      "fields": [
-        "description"
+        "audioChannels"
       ]
     },
     {
       "label": "2.0 Stereo",
-      "match": "(?i)\\b(2[\\s._-]0|stereo|2ch)\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/2-0.png",
+      "match": "^2\\.0$",
+      "image": "https://raw.githubusercontent.com/tmnns/FR-Badges/main/Badges-Text-White/2-0.png",
       "fields": [
-        "description"
-      ]
-    },
-    {
-      "label": "1.0 Mono",
-      "match": "(?i)\\b(mono|1[\\s._-]0|1ch)\\b",
-      "image": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/1-0.png",
-      "fields": [
-        "description"
+        "audioChannels"
       ]
     }
   ]
